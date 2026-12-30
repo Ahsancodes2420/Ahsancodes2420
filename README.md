@@ -45,7 +45,9 @@ and how much to return when their occasion comes.
 
 - 👥 Per-person profiles with **Date · Occasion · Money · Roti · Tram · Other gift · Reason** columns
 - ⚖️ Still-to-return balance for every person — “Barabar” when settled
-- 📱 Offline-first, no account, data stays on the phone
+- ☁️ **Google login + cloud sync** — delete the app, reinstall, log in, your register comes back
+- 📱 Works offline too, syncs when internet returns
+- 💾 Backup & restore file, whole-register or per-person PDF
 - 🤖 Built and published automatically with GitHub Actions
 
 **[⬇️ Download the APK](https://github.com/Ahsancodes2420/len-den-register/releases/latest/download/Len-Den-Register.apk)**
